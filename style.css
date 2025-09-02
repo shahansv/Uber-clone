@@ -8,17 +8,19 @@
 }
 #uber-navbar ul{
     list-style: none;
-    align-items: center;
 }
 
 
 #uber-navbar a{
     color: #FFFFFF;
     text-decoration: none;
-    font-weight: 300;
 
 }
 
 #hero{
     height: 90vh;
+}
+
+#suggestions-card{
+    background-color: #F3F3F3;
 }

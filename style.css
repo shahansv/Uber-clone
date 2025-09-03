@@ -1,11 +1,16 @@
 *{
     padding: 0;
     margin: 0;
+    font-family: "Poppins", sans-serif;
 }
 
 #uber-navbar{
     background-color: #000000;
+    position: fixed;
+    top: 0;
+    width: 100%;
 }
+
 #uber-navbar ul{
     list-style: none;
 }
@@ -14,11 +19,10 @@
 #uber-navbar a{
     color: #FFFFFF;
     text-decoration: none;
-
 }
 
 #hero{
-    height: 90vh;
+    height: 100vh;
 }
 
 #suggestions-card{
